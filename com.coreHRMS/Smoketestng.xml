@@ -1,0 +1,5 @@
+
+<suite name="Suite">
+  <test thread-count="5" name="SmokeTest">
+  </test> <!-- SmokeTest -->
+</suite> <!-- Suite -->

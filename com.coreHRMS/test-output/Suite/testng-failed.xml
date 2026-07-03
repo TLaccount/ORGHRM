@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]">
+  <test thread-count="5" name="PracticeTest(failed)">
+    <classes>
+      <class name="com.tests.TestPIMpage">
+        <methods>
+          <include name="addemployeeandverify"/>
+          <include name="setup"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- com.tests.TestPIMpage -->
+    </classes>
+  </test> <!-- PracticeTest(failed) -->
+</suite> <!-- Failed suite [Suite] -->

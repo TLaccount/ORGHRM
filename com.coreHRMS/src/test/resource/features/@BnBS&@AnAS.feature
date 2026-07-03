@@ -1,0 +1,10 @@
+Feature: Login with OrangeHrm
+
+  Scenario: verify OrangeHrm Welcome page
+   
+    Given navigate the app url
+    When enter the username "admin"
+    When enter the password "admin123"
+    When click on login
+    Then verify welcomePage
+    When click on logout

@@ -1,0 +1,12 @@
+
+<suite name="Suite">
+  <test thread-count="5" name="PracticeTest">
+    <classes>
+      
+      <class name="com.tests.TestPIMpage"/>
+      <methods>
+                <include name="addemployeeandverify"/>	
+        </methods>
+    </classes>
+  </test> <!-- PracticeTest -->
+</suite> <!-- Suite -->
