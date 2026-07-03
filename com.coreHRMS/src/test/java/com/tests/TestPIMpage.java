@@ -26,7 +26,8 @@ public class TestPIMpage extends Basepage {
 		//CommonUtils.loginwithmultrec("Sheet1");
 		//CommonUtils.addmultempandverify("Sheet1");
 		
-		
+		System.out.println("welcome to git");
+		System.out.println("welcome to github");
 		loginPage.login();
 		
 		TestngUtils.assertTrue(CommonUtils.getElementtext(loginPage.getWelcomepage()),"Welcome admin");
